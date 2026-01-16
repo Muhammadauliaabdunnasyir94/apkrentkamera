@@ -1,0 +1,7 @@
+{
+  "name": "Copy of LensRent Pro - Sistem Rental Kamera Terintegrasi",
+  "description": "Aplikasi penyewaan kamera profesional dengan tiga level akses: Customer (sewa & logistik), Admin (operasional & stok), dan Owner (finansial & audit). Desain modern dengan fitur diskon otomatis dan pelacakan COD.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
